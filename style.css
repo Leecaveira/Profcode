@@ -182,3 +182,12 @@ footer {
   color: var(--muted);
   padding: 24px 20px 40px;
 }
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+  nav { padding: 8px 12px; }
+  header, main, footer { padding-left: 12px; padding-right: 12px; }
+}
